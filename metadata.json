@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Management",
+  "description": "Native cafe management app for taking orders and tracking inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
